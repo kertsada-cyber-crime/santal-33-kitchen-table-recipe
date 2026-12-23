@@ -1,7 +1,12 @@
 # Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe
 
+[![make.fun · u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+[![rank](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/kertsada-cyber-crime/santal-33-kitchen-table-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+[![reward](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/kertsada-cyber-crime/santal-33-kitchen-table-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
+
 Entry for the make.fun bounty
-`u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce` ($2).
+`u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce` ($2) —
+see the [bounty page](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce).
 
 `main.py` (stdlib only, deterministic) writes one beginner DIY perfume
 recipe, inspired by the publicly known notes of Le Labo Santal 33, to
